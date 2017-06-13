@@ -13,6 +13,6 @@ GNAT is built with Python, and designed as a plugin for [QGIS](http://www.qgis.o
 * Segmention
 * Delineation of catchment areas
 
-## [Download and Installation](https://github.com/SouthForkResearch/pyGNAT/Releases)
+## [Download and Installation](https://github.com/SouthForkResearch/pyGNAT/wiki/Releases)
 
 GNAT is developed and maintained by [Jesse Langdon](#) for [South For Research, Inc.](http://www.southforkresearch.org)
