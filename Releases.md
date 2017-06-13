@@ -1,6 +1,6 @@
-# Downloads
+## Downloads
 
-## Version 0.1
+### Version 0.1
 
 **[Version 0.1](Downloads/pyGNAT_0.1.zip)** 2017-June-13
 
@@ -9,13 +9,13 @@
 * Initial release of GNAT.
 ```
 
-# Requirements
+## Requirements
 
 You must have latest version of QGIS installed, available [here](http://www.qgis.org/en/site/forusers/download.html). This plugin also requires the [networkx](https://pypi.python.org/pypi/networkx/) Python library. Most QGIS users should already have networkx installed but if you don't then you need to go get it:
 
 `pip install networkx`
 
-# Plugin Installation:
+## Plugin Installation:
 
 Until this plugin is available in a plugin repository, you're going to need to install it manually.
 
