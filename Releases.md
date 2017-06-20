@@ -1,6 +1,13 @@
 ## Downloads
 
-### Version 0.1
+### Version 0.2
+
+**[Version 0.2](Downloads/pyGNAT_0.2.zip)** 2017-June-20
+
+```markdown
+* Also change imported shapefiles to be "simple" networkx graphs.
+* Bug fixes with displaying results.
+```
 
 **[Version 0.1](Downloads/pyGNAT_0.1.zip)** 2017-June-13
 
