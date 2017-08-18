@@ -3,5 +3,5 @@
 [Download and Installation](https://github.com/SouthForkResearch/pyGNAT/wiki/Releases)
 
 Tools
-* [Find Subnetworks](FindSubnetworks.md)
+* [Find Subnetworks](FindSubnetworks)
 * [Generate Network Attributes](#)
